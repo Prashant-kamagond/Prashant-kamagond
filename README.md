@@ -2,11 +2,11 @@
 
 <!-- Dynamic Typing Header -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=100&lines=Hi+%F0%9F%91%8B%2C+I'm+Prashant+Sanjeev+Kamagond;AI+Research+Analyst+%7C+Gen+AI+%26+MLOps+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=100&lines=Hi+%F0%9F%91%8B%2C+I'm+Prashant+Sanjeev+Kamagond;AI%2FML+Engineer+%7C+Gen+AI+%26+Agentic+AI+Enthusiast" alt="Typing SVG" />
 </a>
 
 <p align="center">
-  <b>Architecting Production-Grade Agentic AI, RAG Pipelines, Deep Learning Systems & Real-Time MLOps Infrastructure</b>
+  <b>AI Research Analyst • Architecting Production-Grade Agentic AI, RAG Pipelines, Deep Learning Systems & Real-Time MLOps</b>
 </p>
 
 <!-- Social Badges -->
@@ -33,11 +33,12 @@
 class AIEngineer:
     def __init__(self):
         self.name = "Prashant Sanjeev Kamagond"
+        self.title = "AI/ML Engineer | Gen AI & Agentic AI Enthusiast"
         self.role = "Artificial Intelligence Research Analyst (Full-Time)"
         self.location = "Bengaluru, India"
         self.education = "B.E. in AI & ML — Acharya Institute of Technology (CGPA: 8.70/10)"
         self.focus_areas = [
-            "Generative AI & Multi-Agent Orchestration",
+            "Generative AI & Autonomous Agentic Systems",
             "Retrieval-Augmented Generation (RAG) & Vector Search",
             "Deep Learning (NLP, Audio Signal Processing, Computer Vision)",
             "Event-Driven Data Engineering & Production MLOps"
@@ -47,8 +48,8 @@ class AIEngineer:
         return "Turning research models into scalable, low-latency, fault-tolerant AI systems."
 ```
 
-* 🚀 **Full-Time AI Research Analyst** building production AI/ML workflows, event-driven streaming pipelines (**Kafka, Flink**), and **Medallion Architecture** data lakes (**MinIO**).
-* 🤖 **Gen AI & Agentic Systems Builder** experienced in deploying voice/document agentic pipelines (cutting manual processing time by **40%**) and LLM evaluation frameworks for hallucination, latency, and accuracy.
+* 🚀 **AI/ML Engineer & Full-Time AI Research Analyst** building production AI/ML workflows, event-driven streaming pipelines (**Kafka, Flink**), and **Medallion Architecture** data lakes (**MinIO**).
+* 🤖 **Gen AI & Agentic AI Enthusiast** experienced in deploying voice/document agentic pipelines (cutting manual processing time by **40%**) and LLM evaluation frameworks for hallucination, latency, and accuracy.
 * ⚡ **End-to-End Model Lifecycle:** From multi-task deep learning training on **NVIDIA DGX GPUs** to **ONNX** runtime optimization, **MLflow** experiment tracking, and **Docker** containerization.
 
 ---
@@ -119,8 +120,8 @@ class AIEngineer:
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Prashant-kamagond&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prashant-kamagond&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Prashant-kamagond&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="GitHub Stats"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prashant-kamagond&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </div>
 
 <div align="center">

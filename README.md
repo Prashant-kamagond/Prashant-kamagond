@@ -29,28 +29,13 @@
 
 ## 🧠 About Me
 
-```python
-class AIEngineer:
-    def __init__(self):
-        self.name = "Prashant Sanjeev Kamagond"
-        self.title = "AI/ML Engineer | Gen AI & Agentic AI Enthusiast"
-        self.role = "Artificial Intelligence Research Analyst (Full-Time)"
-        self.location = "Bengaluru, India"
-        self.education = "B.E. in AI & ML — Acharya Institute of Technology (CGPA: 8.70/10)"
-        self.focus_areas = [
-            "Generative AI & Autonomous Agentic Systems",
-            "Retrieval-Augmented Generation (RAG) & Vector Search",
-            "Deep Learning (NLP, Audio Signal Processing, Computer Vision)",
-            "Event-Driven Data Engineering & Production MLOps"
-        ]
+> *"Turning research models into scalable, low-latency, fault-tolerant AI systems."*
 
-    def current_mission(self):
-        return "Turning research models into scalable, low-latency, fault-tolerant AI systems."
-```
-
-* 🚀 **AI/ML Engineer & Full-Time AI Research Analyst** building production AI/ML workflows, event-driven streaming pipelines (**Kafka, Flink**), and **Medallion Architecture** data lakes (**MinIO**).
-* 🤖 **Gen AI & Agentic AI Enthusiast** experienced in deploying voice/document agentic pipelines (cutting manual processing time by **40%**) and LLM evaluation frameworks for hallucination, latency, and accuracy.
-* ⚡ **End-to-End Model Lifecycle:** From multi-task deep learning training on **NVIDIA DGX GPUs** to **ONNX** runtime optimization, **MLflow** experiment tracking, and **Docker** containerization.
+* 💼 **Role:** Full-Time **Artificial Intelligence Research Analyst** | **AI/ML Engineer** based in **Bengaluru, India**
+* 🎓 **Education:** B.E. in Artificial Intelligence & Machine Learning — **Acharya Institute of Technology** (**CGPA: 8.70 / 10**)
+* 🚀 **Production AI & Streaming:** Building end-to-end AI/ML workflows, real-time event-driven pipelines (**Apache Kafka, Apache Flink**), and **Medallion Architecture** data lakes (**MinIO**)
+* 🤖 **Gen AI & Agentic Systems:** Designing multi-step voice/document agentic pipelines (cutting manual processing time by **40%**) alongside automated LLM evaluation suites for hallucination, latency, and accuracy
+* ⚡ **Model Lifecycle & MLOps:** Training multi-task deep learning models on **NVIDIA DGX GPUs**, optimizing inference via **ONNX**, and managing deployments with **MLflow** and **Docker**
 
 ---
 
